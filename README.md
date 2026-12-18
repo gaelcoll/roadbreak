@@ -2,7 +2,7 @@
 
 A browser-based 3D driving simulator built to run directly on the web with zero downloads. 
 
-I created this as a hobby project to explore 3D web graphics, vehicle physics, and game development inside a single HTML/JS workflow.
+I created this as a hobby project with 3D web graphics, vehicle physics, and game development inside a single HTML/JS workflow.
 
 ### What it does
 * **3D Driving Experience:** Drive through a 3D city environment directly from your browser.

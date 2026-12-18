@@ -12,3 +12,5 @@ I created this as a hobby project with 3D web graphics, vehicle physics, and gam
 ### Tech used
 * HTML5, CSS3, and JavaScript (3D rendering)
 * Built combining my own code and game design ideas with AI-assisted development.
+
+**Play online:** [gaelcoll.github.io/roadbreak]
